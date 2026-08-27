@@ -1,0 +1,15 @@
+# Ignorar todos os arquivos e pastas por padrão
+*
+
+# Não ignorar o próprio .gitignore e o README.md raiz
+!.gitignore
+!/README.md
+
+# Ignorar arquivos temporários e sistemas operacionais
+.DS_Store
+Thumbs.db
+node_modules/
+
+# Não ignorar a pasta de entregas do aluno
+!/02-ENTREGAS-DO-ALUNO/
+!/02-ENTREGAS-DO-ALUNO/**

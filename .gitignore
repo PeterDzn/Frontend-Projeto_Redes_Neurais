@@ -1,0 +1,11 @@
+# Ignorar tudo por padrão
+*
+
+# Permitir arquivos da raiz
+!.gitignore
+!/README.md
+
+# Permitir a pasta de entregas do frontend
+!/Pedro - Frontend/
+!/Pedro - Frontend/02-ENTREGAS-DO-ALUNO/
+!/Pedro - Frontend/02-ENTREGAS-DO-ALUNO/**
